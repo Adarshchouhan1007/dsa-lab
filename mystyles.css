@@ -1,0 +1,189 @@
+body {
+    text-align: center;
+}
+
+div {
+    display: inline-block;
+    height: 100px;
+    width: 100px;
+    border: 2px solid black;
+}
+
+#container {
+    width: 800px;
+    height: 200px;
+
+}
+
+#box1 {
+    background-color: aqua;
+}
+
+#box2 {
+    background-color: red;
+}
+
+#box3 {
+    background-color: gray;
+}
+
+#box4 {
+    background-color: rgb(25, 22, 72);
+}
+
+#box5 {
+    background-color: blueviolet;
+}
+
+/*div {
+    height: 100px;
+    width: 100px;
+    background-color: orange;
+    border: 2px solid black;
+    display: inline-block;
+}
+
+body {
+    background-image: url("cloths_image.jpg");
+    background-size: cover;
+}
+
+
+
+
+
+
+
+/*
+* {
+    padding: 0;
+    margin: 0;
+
+    color: white;
+}
+
+#amazon {
+    height: 60px;
+
+    background-color: black;
+
+}
+
+button {
+    background-color: #f08804;
+}
+
+#logo {
+
+    color: #f08804;
+    font-size: 25px;
+}
+
+a {
+    margin-right: 170px;
+}
+
+.contentbox {
+    height: 100px;
+    width: 100px;
+    border: 2px solid black;
+    display: inline-block;
+}
+
+footer {
+    background-color: black;
+    color: white;
+    text-align: center;
+}
+    */
+
+/* 
+
+#one,
+#two,
+#three {
+    display: inline-block;
+    width: 100px;
+    height: 100px;
+    margin: 10px;
+}
+    /*
+
+/*
+
+h1 {
+    text-align: center;
+    font-family: 'Times New Roman';
+    text-transform: uppercase;
+    
+    border-style: solid;
+    border-color: brown;
+or
+border: 2px solid red;
+padding: 50px;
+margin: 50px;
+}
+
+
+
+
+p {
+    text-align: center;
+    font-family: 'Times New Roman';
+
+}
+
+#outer {
+    font-size: 25px;
+    height: 100px;
+    width: 100px;
+    border: 2px solid red;
+    border-radius: 50%;
+}
+
+#inner {
+    font-size: 25px;
+    text-align: center;
+    height: 100px;
+    width: 100px;
+    border: 2px solid red;
+    border-radius: 50%;
+}
+
+ #set3 {
+    height: 100px;
+    width: 100px;
+    background-color: yellow;
+    border: 2px solid red;
+    border-radius: 50%;
+}
+*/
+
+/*
+#Box {
+    background-color: aqua;
+    color: chocolate;
+    font-family: Arial;
+}
+
+
+.heading {
+    color: red;
+    text-align: center;
+    text-decoration: underline;
+    font-weight: lighter;
+    font-size: 10px;
+}
+
+body {
+    background-color: blue;
+}
+
+a {
+    text-decoration: none;
+}
+
+p {
+    font-family: Arial, Helvetica, sans-serif;
+}
+   */
