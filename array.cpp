@@ -44,7 +44,7 @@ int main()
 {
     arr obj;
     int choice;
-    int c;
+    char c;
     do
     {
         cout << "1.input data\n2.display data\n3.insert data\n4.exit\n";
