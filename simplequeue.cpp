@@ -102,4 +102,5 @@ int main()
         cout << "do you want to continue(y/n):";
         cin >> c;
     } while (c == 'y' || c == 'Y');
+    return 0;
 }
